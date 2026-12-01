@@ -1,6 +1,6 @@
 {
  "mode": "premarket",
- "as_of": "2026-12-01T01:52:02.175897Z",
+ "as_of": "2026-12-01T07:53:44.762019Z",
  "market": {
   "SPY": {
    "close": 732.92,
@@ -1410,7 +1410,7 @@
    "atr": 1.35,
    "atr_pct": 11.3,
    "avg_vol": 53195614,
-   "rel_vol": 0.95,
+   "rel_vol": 0.94,
    "hi20": 13.815,
    "hi52": 29.84,
    "lo20": 9.045,
@@ -1423,7 +1423,7 @@
    "status": "Exit",
    "note": "Below MA150 (18.16). Rule broken: not a hold under the system.",
    "alerts": [
-    "moved +10.6% on 0.95x volume"
+    "moved +10.6% on 0.94x volume"
    ],
    "last_date": "2026-11-30"
   },
@@ -1690,7 +1690,7 @@
    "atr": 16.24,
    "atr_pct": 6.24,
    "avg_vol": 3478179,
-   "rel_vol": 1.5,
+   "rel_vol": 1.51,
    "hi20": 261.52,
    "hi52": 267.8706,
    "lo20": 180.47,
@@ -1703,7 +1703,7 @@
    "status": "Hold",
    "note": "48.3% above MA150, trend intact.",
    "alerts": [
-    "moved +8.8% on 1.5x volume"
+    "moved +8.8% on 1.51x volume"
    ],
    "last_date": "2026-11-30"
   }
@@ -1754,11 +1754,11 @@
    "r_multiple": 3.0,
    "mcap_b": 39.3,
    "atr_pct": 6.24,
-   "rel_vol": 1.5,
+   "rel_vol": 1.51,
    "chg1": 8.76,
    "dist_ma150_pct": 48.3,
    "score": 4,
-   "note": "Breakout; +8.8% on 1.5x vol; 48.3% above MA150; ATR 6.24%"
+   "note": "Breakout; +8.8% on 1.51x vol; 48.3% above MA150; ATR 6.24%"
   },
   {
    "symbol": "CRWD",
@@ -1812,7 +1812,7 @@
   "VICR moved +5.5% on 0.92x volume",
   "PANW moved +10.1% on 1.52x volume",
   "SMMT moved +92.0% on 9.01x volume",
-  "WULF moved +10.6% on 0.95x volume",
+  "WULF moved +10.6% on 0.94x volume",
   "VRT moved +5.1% on 0.89x volume",
   "BB moved +5.5% on 0.95x volume",
   "AGNT moved -4.9% on 0.95x volume",
@@ -1820,12 +1820,12 @@
   "CRWD moved +8.3% on 1.5x volume",
   "SNOW moved +5.4% on 2.29x volume",
   "NET moved +11.8% on 1.53x volume",
-  "ZS moved +8.8% on 1.5x volume"
+  "ZS moved +8.8% on 1.51x volume"
  ],
  "grouped_date": "2026-11-30",
  "scan_note": "universe 327, candidates 6, ideas 5",
  "held_missing": [],
- "api_calls": 638,
+ "api_calls": 629,
  "held": [
   "PONY",
   "TGTX",
