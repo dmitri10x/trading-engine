@@ -1,6 +1,6 @@
 {
  "mode": "premarket",
- "as_of": "2026-12-01T07:53:44.762019Z",
+ "as_of": "2026-12-01T09:20:40.214789Z",
  "market": {
   "SPY": {
    "close": 732.92,
@@ -7950,7 +7950,7 @@
    "stop": 219.72,
    "target": 304.0,
    "r_multiple": 2.5,
-   "mcap_b": 92.5,
+   "mcap_b": 98.6,
    "atr_pct": 6.58,
    "rel_vol": 4.02,
    "chg1": 6.63,
@@ -7967,7 +7967,7 @@
    "stop": 298.81,
    "target": 430.57,
    "r_multiple": 3.0,
-   "mcap_b": 106.4,
+   "mcap_b": 118.9,
    "atr_pct": 6.62,
    "rel_vol": 1.53,
    "chg1": 11.78,
@@ -7984,7 +7984,7 @@
    "stop": 236.09,
    "target": 333.57,
    "r_multiple": 3.0,
-   "mcap_b": 39.3,
+   "mcap_b": 42.7,
    "atr_pct": 6.24,
    "rel_vol": 1.51,
    "chg1": 8.76,
@@ -8001,7 +8001,7 @@
    "stop": 212.16,
    "target": 292.94,
    "r_multiple": 2.5,
-   "mcap_b": 223.8,
+   "mcap_b": 242.4,
    "atr_pct": 6.54,
    "rel_vol": 1.5,
    "chg1": 8.31,
@@ -8018,7 +8018,7 @@
    "stop": 266.93,
    "target": 351.91,
    "r_multiple": 2.5,
-   "mcap_b": 97.5,
+   "mcap_b": 102.7,
    "atr_pct": 5.56,
    "rel_vol": 2.29,
    "chg1": 5.4,
@@ -8089,5 +8089,5 @@
  "grouped_date": "2026-11-30",
  "scan_note": "universe 327, candidates 6, ideas 5",
  "held_missing": [],
- "api_calls": 629
+ "api_calls": 635
 }
