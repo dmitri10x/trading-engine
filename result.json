@@ -1,6 +1,6 @@
 {
- "mode": "premarket",
- "as_of": "2026-12-02T14:37:07.934818Z",
+ "mode": "midday",
+ "as_of": "2026-12-02T16:01:31.191920Z",
  "market": {
   "SPY": {
    "close": 739.05,
@@ -8044,93 +8044,7 @@
    "last_date": "2026-12-01"
   }
  },
- "ideas": [
-  {
-   "symbol": "RKT",
-   "name": "Rocket Companies, Inc.",
-   "setup": "Volume surge",
-   "price": 15.07,
-   "entry": 15.07,
-   "stop": 14.15,
-   "target": 17.37,
-   "r_multiple": 2.5,
-   "mcap_b": 42.8,
-   "atr_pct": 4.05,
-   "rel_vol": 1.7,
-   "chg1": 3.15,
-   "dist_ma150_pct": 11.4,
-   "score": 4,
-   "note": "Volume surge; +3.1% on 1.7x vol; 11.4% above MA150; ATR 4.05%"
-  },
-  {
-   "symbol": "SNOW",
-   "name": "Snowflake Inc.",
-   "setup": "Volume surge",
-   "price": 299.72,
-   "entry": 299.72,
-   "stop": 275.16,
-   "target": 361.12,
-   "r_multiple": 2.5,
-   "mcap_b": 105.7,
-   "atr_pct": 5.46,
-   "rel_vol": 2.06,
-   "chg1": 2.92,
-   "dist_ma150_pct": 7.8,
-   "score": 4,
-   "note": "Volume surge; +2.9% on 2.06x vol; 7.8% above MA150; ATR 5.46%"
-  },
-  {
-   "symbol": "NCLH",
-   "name": "Norwegian Cruise Line Holdings Ltd. Ordinary Shares",
-   "setup": "Breakout",
-   "price": 19.05,
-   "entry": 19.05,
-   "stop": 17.79,
-   "target": 22.83,
-   "r_multiple": 3.0,
-   "mcap_b": 8.7,
-   "atr_pct": 4.41,
-   "rel_vol": 1.68,
-   "chg1": 8.73,
-   "dist_ma150_pct": 9.0,
-   "score": 3,
-   "note": "Breakout; +8.7% on 1.68x vol; 9.0% above MA150; ATR 4.41%"
-  },
-  {
-   "symbol": "TEM",
-   "name": "Tempus AI, Inc. Class A Common Stock",
-   "setup": "Volume surge",
-   "price": 61.83,
-   "entry": 61.83,
-   "stop": 53.1,
-   "target": 85.75,
-   "r_multiple": 2.7,
-   "mcap_b": 11.3,
-   "atr_pct": 9.41,
-   "rel_vol": 1.64,
-   "chg1": 3.27,
-   "dist_ma150_pct": 3.2,
-   "score": 3,
-   "note": "Volume surge; +3.3% on 1.64x vol; 3.2% above MA150; ATR 9.41%"
-  },
-  {
-   "symbol": "NTAP",
-   "name": "NetApp, Inc",
-   "setup": "Volume surge",
-   "price": 179.74,
-   "entry": 179.74,
-   "stop": 163.53,
-   "target": 220.27,
-   "r_multiple": 2.5,
-   "mcap_b": 35.3,
-   "atr_pct": 6.01,
-   "rel_vol": 1.76,
-   "chg1": 6.23,
-   "dist_ma150_pct": 1.8,
-   "score": 3,
-   "note": "Volume surge; +6.2% on 1.76x vol; 1.8% above MA150; ATR 6.01%"
-  }
- ],
+ "ideas": [],
  "alerts": [
   "ACHR moved +5.4% on 1.06x volume",
   "ANET moved +7.5% on 0.85x volume",
@@ -8219,7 +8133,6 @@
   "WMB moved +4.1% on 0.88x volume"
  ],
  "grouped_date": "2026-12-01",
- "scan_note": "universe 328, candidates 7, ideas 5",
  "held_missing": [],
- "api_calls": 644
+ "api_calls": 630
 }
