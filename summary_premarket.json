@@ -1,6 +1,6 @@
 {
  "mode": "premarket",
- "as_of": "2026-12-08T02:22:23.870839Z",
+ "as_of": "2026-12-08T05:46:36.074998Z",
  "market": {
   "SPY": {
    "close": 721.14,
@@ -874,7 +874,7 @@
    "atr": 2.91,
    "atr_pct": 2.32,
    "avg_vol": 24211049,
-   "rel_vol": 0.91,
+   "rel_vol": 0.9,
    "hi20": 133.1899,
    "hi52": 135.155,
    "lo20": 123.27,
@@ -1706,9 +1706,9 @@
   "RBLX moved +8.0% on 2.69x volume"
  ],
  "grouped_date": "2026-12-07",
- "scan_note": "universe 331, candidates 2, ideas 2",
+ "scan_note": "universe 330, candidates 2, ideas 2",
  "held_missing": [],
- "api_calls": 632,
+ "api_calls": 659,
  "held": [
   "PONY",
   "TGTX",
