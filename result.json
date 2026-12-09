@@ -1,6 +1,6 @@
 {
- "mode": "premarket",
- "as_of": "2026-12-08T05:46:36.074998Z",
+ "mode": "close",
+ "as_of": "2026-12-08T23:29:18.461804Z",
  "market": {
   "SPY": {
    "close": 721.14,
@@ -6883,6 +6883,30 @@
    "alerts": [],
    "last_date": "2026-12-07"
   },
+  "MDLZ": {
+   "close": 66.4,
+   "ma150": 62.41,
+   "ma150_full": true,
+   "ma20": 66.76,
+   "ma50": 64.11,
+   "atr": 1.24,
+   "atr_pct": 1.87,
+   "avg_vol": 8208514,
+   "rel_vol": 1.08,
+   "hi20": 68.92,
+   "hi52": 68.92,
+   "lo20": 64.83,
+   "chg1": -0.2,
+   "chg5": -0.84,
+   "above_ma150": true,
+   "dist_ma150_pct": 6.4,
+   "stop": 64.54,
+   "target": 70.12,
+   "status": "Hold",
+   "note": "6.4% above MA150, trend intact.",
+   "alerts": [],
+   "last_date": "2026-12-07"
+  },
   "VGK": {
    "close": 86.86,
    "ma150": 88.55,
@@ -8044,42 +8068,7 @@
    "last_date": "2026-12-07"
   }
  },
- "ideas": [
-  {
-   "symbol": "RBLX",
-   "name": "Roblox Corporation",
-   "setup": "Volume surge",
-   "price": 64.5,
-   "entry": 64.5,
-   "stop": 58.89,
-   "target": 78.53,
-   "r_multiple": 2.5,
-   "mcap_b": 42.8,
-   "atr_pct": 5.8,
-   "rel_vol": 2.69,
-   "chg1": 7.97,
-   "dist_ma150_pct": 37.0,
-   "score": 5,
-   "note": "Volume surge; +8.0% on 2.69x vol; 37.0% above MA150; ATR 5.8%"
-  },
-  {
-   "symbol": "SHOP",
-   "name": "Shopify Inc. Class A subordinate voting shares",
-   "setup": "Volume surge",
-   "price": 147.02,
-   "entry": 147.02,
-   "stop": 133.96,
-   "target": 179.67,
-   "r_multiple": 2.5,
-   "mcap_b": 182.3,
-   "atr_pct": 5.92,
-   "rel_vol": 2.11,
-   "chg1": 3.78,
-   "dist_ma150_pct": 9.3,
-   "score": 4,
-   "note": "Volume surge; +3.8% on 2.11x vol; 9.3% above MA150; ATR 5.92%"
-  }
- ],
+ "ideas": [],
  "alerts": [
   "PONY moved -4.2% on 0.69x volume",
   "TGTX moved -6.1% on 1.03x volume",
@@ -8156,7 +8145,6 @@
   "ETHA moved -5.1% on 1.56x volume"
  ],
  "grouped_date": "2026-12-07",
- "scan_note": "universe 330, candidates 2, ideas 2",
  "held_missing": [],
- "api_calls": 659
+ "api_calls": 634
 }
