@@ -1,6 +1,6 @@
 {
  "mode": "premarket",
- "as_of": "2026-12-10T02:55:13.300390Z",
+ "as_of": "2026-12-10T07:06:02.737491Z",
  "market": {
   "SPY": {
    "close": 724.75,
@@ -202,7 +202,7 @@
    "atr": 9.71,
    "atr_pct": 3.77,
    "avg_vol": 43402001,
-   "rel_vol": 0.67,
+   "rel_vol": 0.66,
    "hi20": 274.87,
    "hi52": 287.2,
    "lo20": 235.96,
@@ -274,7 +274,7 @@
    "atr": 7.54,
    "atr_pct": 2.14,
    "avg_vol": 41199465,
-   "rel_vol": 0.79,
+   "rel_vol": 0.77,
    "hi20": 360.83,
    "hi52": 360.83,
    "lo20": 340.56,
@@ -396,7 +396,7 @@
    "atr": 7.9,
    "atr_pct": 4.58,
    "avg_vol": 5067935,
-   "rel_vol": 0.66,
+   "rel_vol": 0.65,
    "hi20": 181.77,
    "hi52": 238.9999,
    "lo20": 151.588,
@@ -492,7 +492,7 @@
    "atr": 22.86,
    "atr_pct": 6.55,
    "avg_vol": 34102348,
-   "rel_vol": 1.15,
+   "rel_vol": 1.14,
    "hi20": 430.495,
    "hi52": 498.83,
    "lo20": 344.33,
@@ -505,7 +505,7 @@
    "status": "Exit",
    "note": "Below MA150 (379.64). Rule broken: not a hold under the system.",
    "alerts": [
-    "moved -4.3% on 1.15x volume"
+    "moved -4.3% on 1.14x volume"
    ],
    "last_date": "2026-12-09"
   },
@@ -542,7 +542,7 @@
    "atr": 7.07,
    "atr_pct": 7.12,
    "avg_vol": 30121666,
-   "rel_vol": 0.99,
+   "rel_vol": 0.95,
    "hi20": 130.7699,
    "hi52": 250.25,
    "lo20": 92.27,
@@ -666,7 +666,7 @@
    "atr": 69.1,
    "atr_pct": 9.35,
    "avg_vol": 35607874,
-   "rel_vol": 1.42,
+   "rel_vol": 1.41,
    "hi20": 827.58,
    "hi52": 1255,
    "lo20": 548.13,
@@ -679,7 +679,7 @@
    "status": "Exit",
    "note": "Below MA150 (906.76). Rule broken: not a hold under the system.",
    "alerts": [
-    "moved +11.1% on 1.42x volume"
+    "moved +11.1% on 1.41x volume"
    ],
    "last_date": "2026-12-09"
   },
@@ -886,7 +886,7 @@
    "atr": 8.83,
    "atr_pct": 5.49,
    "avg_vol": 12395102,
-   "rel_vol": 0.6,
+   "rel_vol": 0.59,
    "hi20": 183.4,
    "hi52": 259.92,
    "lo20": 149.13,
@@ -958,7 +958,7 @@
    "atr": 1.93,
    "atr_pct": 13.53,
    "avg_vol": 84838862,
-   "rel_vol": 0.75,
+   "rel_vol": 0.74,
    "hi20": 21.755,
    "hi52": 70.7066,
    "lo20": 11.3429,
@@ -971,7 +971,7 @@
    "status": "Exit",
    "note": "Below MA150 (39.17). Rule broken: not a hold under the system.",
    "alerts": [
-    "moved +7.0% on 0.75x volume"
+    "moved +7.0% on 0.74x volume"
    ],
    "last_date": "2026-12-09"
   },
@@ -1254,7 +1254,7 @@
    "atr": 27.9,
    "atr_pct": 6.12,
    "avg_vol": 9283041,
-   "rel_vol": 0.89,
+   "rel_vol": 0.87,
    "hi20": 481.24,
    "hi52": 481.24,
    "lo20": 301.28,
@@ -1374,7 +1374,7 @@
    "atr": 18.99,
    "atr_pct": 6.0,
    "avg_vol": 29904659,
-   "rel_vol": 1.28,
+   "rel_vol": 1.26,
    "hi20": 369.82,
    "hi52": 495,
    "lo20": 278,
@@ -1570,7 +1570,7 @@
    "atr": 17.59,
    "atr_pct": 7.01,
    "avg_vol": 2959401,
-   "rel_vol": 10.46,
+   "rel_vol": 10.45,
    "hi20": 253.25,
    "hi52": 323.25,
    "lo20": 101.372,
@@ -1583,7 +1583,7 @@
    "status": "Hold",
    "note": "23.6% above MA150, trend intact.",
    "alerts": [
-    "moved +22.7% on 10.46x volume"
+    "moved +22.7% on 10.45x volume"
    ],
    "last_date": "2026-12-09"
   },
@@ -1652,11 +1652,11 @@
    "r_multiple": 3.0,
    "mcap_b": 10.9,
    "atr_pct": 7.01,
-   "rel_vol": 10.46,
+   "rel_vol": 10.45,
    "chg1": 22.7,
    "dist_ma150_pct": 23.6,
    "score": 5,
-   "note": "Breakout; +22.7% on 10.46x vol; 23.6% above MA150; ATR 7.01%"
+   "note": "Breakout; +22.7% on 10.45x vol; 23.6% above MA150; ATR 7.01%"
   },
   {
    "symbol": "CHWY",
@@ -1695,25 +1695,25 @@
  ],
  "alerts": [
   "MARA moved +16.6% on 1.5x volume",
-  "TSLA moved -4.3% on 1.15x volume",
+  "TSLA moved -4.3% on 1.14x volume",
   "CRM moved -4.7% on 0.87x volume",
   "OPEN moved +9.3% on 1.09x volume",
-  "MU moved +11.1% on 1.42x volume",
+  "MU moved +11.1% on 1.41x volume",
   "MP moved +6.3% on 1.31x volume",
-  "IREN moved +7.0% on 0.75x volume",
+  "IREN moved +7.0% on 0.74x volume",
   "CORZ moved +6.4% on 1.0x volume",
   "HOOD moved +7.2% on 1.24x volume",
   "COIN moved +8.8% on 1.46x volume",
   "WULF moved +6.0% on 1.03x volume",
   "BMNR moved +7.3% on 1.45x volume",
-  "MOD moved +22.7% on 10.46x volume",
+  "MOD moved +22.7% on 10.45x volume",
   "SNPS moved +8.9% on 2.66x volume",
   "CHWY moved +28.2% on 6.76x volume"
  ],
  "grouped_date": "2026-12-09",
  "scan_note": "universe 328, candidates 4, ideas 3",
  "held_missing": [],
- "api_calls": 632,
+ "api_calls": 631,
  "held": [
   "PONY",
   "TGTX",
