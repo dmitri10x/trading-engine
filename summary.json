@@ -1,6 +1,6 @@
 {
  "mode": "premarket",
- "as_of": "2026-12-11T08:39:44.930857Z",
+ "as_of": "2026-12-11T10:06:23.971317Z",
  "market": {
   "SPY": {
    "close": 703.5,
@@ -1662,7 +1662,7 @@
    "stop": 36.65,
    "target": 49.74,
    "r_multiple": 2.5,
-   "mcap_b": 4.5,
+   "mcap_b": 5.2,
    "atr_pct": 6.17,
    "rel_vol": 4.53,
    "chg1": 15.57,
@@ -1679,7 +1679,7 @@
    "stop": 29.98,
    "target": 36.88,
    "r_multiple": 2.5,
-   "mcap_b": 28.3,
+   "mcap_b": 27.9,
    "atr_pct": 4.11,
    "rel_vol": 1.53,
    "chg1": 4.48,
@@ -1726,7 +1726,7 @@
  "grouped_date": "2026-12-10",
  "scan_note": "universe 330, candidates 2, ideas 2",
  "held_missing": [],
- "api_calls": 625,
+ "api_calls": 627,
  "held": [
   "PONY",
   "TGTX",
