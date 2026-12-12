@@ -1,6 +1,6 @@
 {
  "mode": "premarket",
- "as_of": "2026-12-12T08:56:19.550863Z",
+ "as_of": "2026-12-12T10:29:17.390066Z",
  "market": {
   "SPY": {
    "close": 705.29,
@@ -1754,7 +1754,7 @@
  "grouped_date": "2026-12-11",
  "scan_note": "universe 331, candidates 4, ideas 4",
  "held_missing": [],
- "api_calls": 633,
+ "api_calls": 637,
  "held": [
   "PONY",
   "TGTX",
