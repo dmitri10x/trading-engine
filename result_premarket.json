@@ -1,6 +1,6 @@
 {
  "mode": "premarket",
- "as_of": "2026-12-15T09:59:36.590814Z",
+ "as_of": "2026-12-15T13:28:12.298581Z",
  "market": {
   "SPY": {
    "close": 697.43,
@@ -8118,5 +8118,5 @@
  "grouped_date": "2026-12-14",
  "scan_note": "universe 330, candidates 3, ideas 3",
  "held_missing": [],
- "api_calls": 631
+ "api_calls": 637
 }
