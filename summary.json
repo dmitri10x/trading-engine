@@ -1,6 +1,6 @@
 {
- "mode": "premarket",
- "as_of": "2026-12-16T08:08:50.975238Z",
+ "mode": "close",
+ "as_of": "2026-12-16T20:59:45.456213Z",
  "market": {
   "SPY": {
    "close": 688.57,
@@ -1564,53 +1564,9 @@
     "moved -5.7% on 1.48x volume"
    ],
    "last_date": "2026-12-15"
-  },
-  "NET": {
-   "close": 343.54,
-   "ma150": 288.79,
-   "ma150_full": true,
-   "ma20": 322.9,
-   "ma50": 314.81,
-   "atr": 28.33,
-   "atr_pct": 8.25,
-   "avg_vol": 5493607,
-   "rel_vol": 2.22,
-   "hi20": 389,
-   "hi52": 389,
-   "lo20": 265.74,
-   "chg1": 10.27,
-   "chg5": -8.63,
-   "above_ma150": true,
-   "dist_ma150_pct": 19.0,
-   "stop": 301.05,
-   "target": 428.52,
-   "status": "Hold",
-   "note": "19.0% above MA150, trend intact.",
-   "alerts": [
-    "moved +10.3% on 2.22x volume"
-   ],
-   "last_date": "2026-12-15"
   }
  },
- "ideas": [
-  {
-   "symbol": "NET",
-   "name": "Cloudflare, Inc. Class A common stock, par value $0.001 per share",
-   "setup": "Volume surge",
-   "price": 343.54,
-   "entry": 343.54,
-   "stop": 301.05,
-   "target": 449.77,
-   "r_multiple": 2.5,
-   "mcap_b": 110.9,
-   "atr_pct": 8.25,
-   "rel_vol": 2.22,
-   "chg1": 10.27,
-   "dist_ma150_pct": 19.0,
-   "score": 4,
-   "note": "Volume surge; +10.3% on 2.22x vol; 19.0% above MA150; ATR 8.25%"
-  }
- ],
+ "ideas": [],
  "alerts": [
   "PONY moved -7.7% on 0.75x volume",
   "ACHR moved -8.1% on 1.11x volume",
@@ -1625,13 +1581,11 @@
   "COIN moved -4.6% on 0.96x volume",
   "WULF moved +5.7% on 0.92x volume",
   "BB moved +4.7% on 1.58x volume",
-  "AGNT moved -5.7% on 1.48x volume",
-  "NET moved +10.3% on 2.22x volume"
+  "AGNT moved -5.7% on 1.48x volume"
  ],
  "grouped_date": "2026-12-15",
- "scan_note": "universe 331, candidates 1, ideas 1",
  "held_missing": [],
- "api_calls": 648,
+ "api_calls": 628,
  "held": [
   "PONY",
   "TGTX",
