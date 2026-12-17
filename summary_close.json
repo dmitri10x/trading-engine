@@ -1,6 +1,6 @@
 {
  "mode": "close",
- "as_of": "2026-12-16T20:59:45.456213Z",
+ "as_of": "2026-12-16T23:32:25.276579Z",
  "market": {
   "SPY": {
    "close": 688.57,
@@ -1585,7 +1585,7 @@
  ],
  "grouped_date": "2026-12-15",
  "held_missing": [],
- "api_calls": 628,
+ "api_calls": 630,
  "held": [
   "PONY",
   "TGTX",
