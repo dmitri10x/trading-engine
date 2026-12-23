@@ -1,6 +1,6 @@
 {
- "mode": "close",
- "as_of": "2026-12-22T22:24:59.916797Z",
+ "mode": "premarket",
+ "as_of": "2026-12-23T00:19:58.368507Z",
  "market": {
   "SPY": {
    "close": 731.48,
@@ -1558,9 +1558,139 @@
     "moved +15.2% on 1.11x volume"
    ],
    "last_date": "2026-12-21"
+  },
+  "RBLX": {
+   "close": 78.08,
+   "ma150": 48.93,
+   "ma150_full": true,
+   "ma20": 64.25,
+   "ma50": 55.48,
+   "atr": 3.99,
+   "atr_pct": 5.12,
+   "avg_vol": 11568674,
+   "rel_vol": 1.72,
+   "hi20": 79.62,
+   "hi52": 91.09,
+   "lo20": 50.415,
+   "chg1": 8.67,
+   "chg5": 10.75,
+   "above_ma150": true,
+   "dist_ma150_pct": 59.6,
+   "stop": 72.09,
+   "target": 90.06,
+   "status": "Hold",
+   "note": "59.6% above MA150, trend intact.",
+   "alerts": [
+    "moved +8.7% on 1.72x volume"
+   ],
+   "last_date": "2026-12-21"
+  },
+  "VST": {
+   "close": 148.9,
+   "ma150": 144.96,
+   "ma150_full": true,
+   "ma20": 130.46,
+   "ma50": 135.12,
+   "atr": 6.04,
+   "atr_pct": 4.06,
+   "avg_vol": 4872031,
+   "rel_vol": 1.82,
+   "hi20": 150.01,
+   "hi52": 182.56,
+   "lo20": 115.51,
+   "chg1": 6.46,
+   "chg5": 16.69,
+   "above_ma150": true,
+   "dist_ma150_pct": 2.7,
+   "stop": 139.84,
+   "target": 167.02,
+   "status": "Watch",
+   "note": "Only 2.7% above MA150. One bad day flips it.",
+   "alerts": [
+    "moved +6.5% on 1.82x volume"
+   ],
+   "last_date": "2026-12-21"
+  },
+  "U": {
+   "close": 54.13,
+   "ma150": 39.57,
+   "ma150_full": true,
+   "ma20": 50.51,
+   "ma50": 46.96,
+   "atr": 3.14,
+   "atr_pct": 5.79,
+   "avg_vol": 9509062,
+   "rel_vol": 1.88,
+   "hi20": 56.21,
+   "hi52": 56.21,
+   "lo20": 44.96,
+   "chg1": 8.39,
+   "chg5": 9.02,
+   "above_ma150": true,
+   "dist_ma150_pct": 36.8,
+   "stop": 49.43,
+   "target": 63.53,
+   "status": "Hold",
+   "note": "36.8% above MA150, trend intact.",
+   "alerts": [
+    "moved +8.4% on 1.88x volume"
+   ],
+   "last_date": "2026-12-21"
   }
  },
- "ideas": [],
+ "ideas": [
+  {
+   "symbol": "RBLX",
+   "name": "Roblox Corporation",
+   "setup": "Volume surge",
+   "price": 78.08,
+   "entry": 78.08,
+   "stop": 72.09,
+   "target": 93.05,
+   "r_multiple": 2.5,
+   "mcap_b": 55.9,
+   "atr_pct": 5.12,
+   "rel_vol": 1.72,
+   "chg1": 8.67,
+   "dist_ma150_pct": 59.6,
+   "score": 4,
+   "note": "Volume surge; +8.7% on 1.72x vol; 59.6% above MA150; ATR 5.12%"
+  },
+  {
+   "symbol": "U",
+   "name": "Unity Software Inc.",
+   "setup": "Volume surge",
+   "price": 54.13,
+   "entry": 54.13,
+   "stop": 49.43,
+   "target": 65.88,
+   "r_multiple": 2.5,
+   "mcap_b": 24.0,
+   "atr_pct": 5.79,
+   "rel_vol": 1.88,
+   "chg1": 8.39,
+   "dist_ma150_pct": 36.8,
+   "score": 4,
+   "note": "Volume surge; +8.4% on 1.88x vol; 36.8% above MA150; ATR 5.79%"
+  },
+  {
+   "symbol": "VST",
+   "name": "Vistra Corp.",
+   "setup": "Breakout",
+   "price": 148.9,
+   "entry": 148.9,
+   "stop": 139.84,
+   "target": 176.08,
+   "r_multiple": 3.0,
+   "mcap_b": 50.5,
+   "atr_pct": 4.06,
+   "rel_vol": 1.82,
+   "chg1": 6.46,
+   "dist_ma150_pct": 2.7,
+   "score": 3,
+   "note": "Breakout; +6.5% on 1.82x vol; 2.7% above MA150; ATR 4.06%"
+  }
+ ],
  "alerts": [
   "PONY moved +8.0% on 1.33x volume",
   "MARA moved -9.3% on 0.93x volume",
@@ -1572,11 +1702,15 @@
   "WULF moved -7.7% on 0.75x volume",
   "BB moved +5.3% on 1.3x volume",
   "DJT moved -9.7% on 1.46x volume",
-  "AGNT moved +15.2% on 1.11x volume"
+  "AGNT moved +15.2% on 1.11x volume",
+  "RBLX moved +8.7% on 1.72x volume",
+  "VST moved +6.5% on 1.82x volume",
+  "U moved +8.4% on 1.88x volume"
  ],
  "grouped_date": "2026-12-21",
+ "scan_note": "universe 329, candidates 3, ideas 3",
  "held_missing": [],
- "api_calls": 625,
+ "api_calls": 634,
  "held": [
   "PONY",
   "TGTX",

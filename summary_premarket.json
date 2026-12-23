@@ -1,6 +1,6 @@
 {
  "mode": "premarket",
- "as_of": "2026-12-22T02:02:43.179930Z",
+ "as_of": "2026-12-23T00:19:58.368507Z",
  "market": {
   "SPY": {
    "close": 731.48,
@@ -665,8 +665,8 @@
    "ma150_full": true,
    "ma20": 725.76,
    "ma50": 787.27,
-   "atr": 65.31,
-   "atr_pct": 8.16,
+   "atr": 59.48,
+   "atr_pct": 7.44,
    "avg_vol": 42966400,
    "rel_vol": 0.7,
    "hi20": 877,
@@ -676,8 +676,8 @@
    "chg5": 8.16,
    "above_ma150": false,
    "dist_ma150_pct": -12.0,
-   "stop": 702.03,
-   "target": 995.94,
+   "stop": 710.78,
+   "target": 978.44,
    "status": "Exit",
    "note": "Below MA150 (908.6). Rule broken: not a hold under the system.",
    "alerts": [],
@@ -812,7 +812,7 @@
    "atr": 25.92,
    "atr_pct": 3.59,
    "avg_vol": 15896195,
-   "rel_vol": 0.9,
+   "rel_vol": 0.89,
    "hi20": 735.88,
    "hi52": 779.8192,
    "lo20": 567.75,
@@ -956,7 +956,7 @@
    "atr": 1.41,
    "atr_pct": 10.45,
    "avg_vol": 82183557,
-   "rel_vol": 0.84,
+   "rel_vol": 0.82,
    "hi20": 17.17,
    "hi52": 70.7066,
    "lo20": 11.07,
@@ -969,7 +969,7 @@
    "status": "Exit",
    "note": "Below MA150 (36.87). Rule broken: not a hold under the system.",
    "alerts": [
-    "moved -4.8% on 0.84x volume"
+    "moved -4.8% on 0.82x volume"
    ],
    "last_date": "2026-12-21"
   },
@@ -1636,32 +1636,6 @@
     "moved +8.4% on 1.88x volume"
    ],
    "last_date": "2026-12-21"
-  },
-  "TWST": {
-   "close": 139.03,
-   "ma150": 117.54,
-   "ma150_full": true,
-   "ma20": 112.8,
-   "ma50": 126.28,
-   "atr": 9.44,
-   "atr_pct": 6.79,
-   "avg_vol": 2343381,
-   "rel_vol": 1.69,
-   "hi20": 144.8899,
-   "hi52": 219.7126,
-   "lo20": 94.78,
-   "chg1": 6.63,
-   "chg5": 41.38,
-   "above_ma150": true,
-   "dist_ma150_pct": 18.3,
-   "stop": 124.87,
-   "target": 167.35,
-   "status": "Hold",
-   "note": "18.3% above MA150, trend intact.",
-   "alerts": [
-    "moved +6.6% on 1.69x volume"
-   ],
-   "last_date": "2026-12-21"
   }
  },
  "ideas": [
@@ -1674,7 +1648,7 @@
    "stop": 72.09,
    "target": 93.05,
    "r_multiple": 2.5,
-   "mcap_b": 51.4,
+   "mcap_b": 55.9,
    "atr_pct": 5.12,
    "rel_vol": 1.72,
    "chg1": 8.67,
@@ -1691,30 +1665,13 @@
    "stop": 49.43,
    "target": 65.88,
    "r_multiple": 2.5,
-   "mcap_b": 22.2,
+   "mcap_b": 24.0,
    "atr_pct": 5.79,
    "rel_vol": 1.88,
    "chg1": 8.39,
    "dist_ma150_pct": 36.8,
    "score": 4,
    "note": "Volume surge; +8.4% on 1.88x vol; 36.8% above MA150; ATR 5.79%"
-  },
-  {
-   "symbol": "TWST",
-   "name": "Twist Bioscience Corporation Common Stock",
-   "setup": "Volume surge",
-   "price": 139.03,
-   "entry": 139.03,
-   "stop": 124.87,
-   "target": 174.43,
-   "r_multiple": 2.5,
-   "mcap_b": 8.9,
-   "atr_pct": 6.79,
-   "rel_vol": 1.69,
-   "chg1": 6.63,
-   "dist_ma150_pct": 18.3,
-   "score": 4,
-   "note": "Volume surge; +6.6% on 1.69x vol; 18.3% above MA150; ATR 6.79%"
   },
   {
    "symbol": "VST",
@@ -1725,7 +1682,7 @@
    "stop": 139.84,
    "target": 176.08,
    "r_multiple": 3.0,
-   "mcap_b": 47.5,
+   "mcap_b": 50.5,
    "atr_pct": 4.06,
    "rel_vol": 1.82,
    "chg1": 6.46,
@@ -1740,7 +1697,7 @@
   "ASTS moved +16.7% on 3.48x volume",
   "RDDT moved +5.2% on 1.28x volume",
   "SOUN moved +4.0% on 1.52x volume",
-  "IREN moved -4.8% on 0.84x volume",
+  "IREN moved -4.8% on 0.82x volume",
   "CORZ moved -5.4% on 0.85x volume",
   "WULF moved -7.7% on 0.75x volume",
   "BB moved +5.3% on 1.3x volume",
@@ -1748,13 +1705,12 @@
   "AGNT moved +15.2% on 1.11x volume",
   "RBLX moved +8.7% on 1.72x volume",
   "VST moved +6.5% on 1.82x volume",
-  "U moved +8.4% on 1.88x volume",
-  "TWST moved +6.6% on 1.69x volume"
+  "U moved +8.4% on 1.88x volume"
  ],
  "grouped_date": "2026-12-21",
- "scan_note": "universe 329, candidates 4, ideas 4",
+ "scan_note": "universe 329, candidates 3, ideas 3",
  "held_missing": [],
- "api_calls": 627,
+ "api_calls": 634,
  "held": [
   "PONY",
   "TGTX",
