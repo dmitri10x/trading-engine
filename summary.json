@@ -1,6 +1,6 @@
 {
- "mode": "close",
- "as_of": "2026-12-23T22:08:49.905580Z",
+ "mode": "premarket",
+ "as_of": "2026-12-24T00:09:47.764431Z",
  "market": {
   "SPY": {
    "close": 728.7,
@@ -1596,8 +1596,9 @@
   "AGNT moved -10.9% on 1.03x volume"
  ],
  "grouped_date": "2026-12-22",
+ "scan_note": "universe 327, candidates 0, ideas 0",
  "held_missing": [],
- "api_calls": 620,
+ "api_calls": 622,
  "held": [
   "PONY",
   "TGTX",
