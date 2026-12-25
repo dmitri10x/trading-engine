@@ -1,6 +1,6 @@
 {
- "mode": "close",
- "as_of": "2026-12-24T22:09:56.028810Z",
+ "mode": "premarket",
+ "as_of": "2026-12-25T00:01:48.468431Z",
  "market": {
   "SPY": {
    "close": 734.44,
@@ -1558,9 +1558,51 @@
    "note": "Below MA150 (3.92). Rule broken: not a hold under the system.",
    "alerts": [],
    "last_date": "2026-12-23"
+  },
+  "RBLX": {
+   "close": 76.75,
+   "ma150": 49.34,
+   "ma150_full": true,
+   "ma20": 66.6,
+   "ma50": 56.54,
+   "atr": 4.1,
+   "atr_pct": 5.35,
+   "avg_vol": 11528990,
+   "rel_vol": 1.64,
+   "hi20": 79.62,
+   "hi52": 91.09,
+   "lo20": 51.255,
+   "chg1": 1.75,
+   "chg5": 10.5,
+   "above_ma150": true,
+   "dist_ma150_pct": 55.5,
+   "stop": 70.59,
+   "target": 89.07,
+   "status": "Hold",
+   "note": "55.5% above MA150, trend intact.",
+   "alerts": [],
+   "last_date": "2026-12-23"
   }
  },
- "ideas": [],
+ "ideas": [
+  {
+   "symbol": "RBLX",
+   "name": "Roblox Corporation",
+   "setup": "Volume surge",
+   "price": 76.75,
+   "entry": 76.75,
+   "stop": 70.59,
+   "target": 92.15,
+   "r_multiple": 2.5,
+   "mcap_b": 54.9,
+   "atr_pct": 5.35,
+   "rel_vol": 1.64,
+   "chg1": 1.75,
+   "dist_ma150_pct": 55.5,
+   "score": 4,
+   "note": "Volume surge; +1.8% on 1.64x vol; 55.5% above MA150; ATR 5.35%"
+  }
+ ],
  "alerts": [
   "NVDA moved +4.4% on 0.7x volume",
   "MARA moved +4.8% on 0.62x volume",
@@ -1575,8 +1617,9 @@
   "BMNR moved +4.1% on 0.95x volume"
  ],
  "grouped_date": "2026-12-23",
+ "scan_note": "universe 328, candidates 1, ideas 1",
  "held_missing": [],
- "api_calls": 629,
+ "api_calls": 623,
  "held": [
   "PONY",
   "TGTX",
