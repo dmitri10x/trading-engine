@@ -1,27 +1,27 @@
 {
  "mode": "premarket",
- "as_of": "2026-12-29T01:14:37.643910Z",
+ "as_of": "2026-12-29T02:52:30.318406Z",
  "market": {
   "SPY": {
-   "close": 740.23,
-   "chg1": 0.79,
-   "chg5": 2.93,
+   "close": 738.58,
+   "chg1": -0.22,
+   "chg5": 1.54,
    "above_ma150": false,
-   "ma50": 738.61
+   "ma50": 737.95
   },
   "QQQ": {
-   "close": 680.84,
-   "chg1": 0.53,
-   "chg5": 2.02,
+   "close": 678.67,
+   "chg1": -0.32,
+   "chg5": 0.11,
    "above_ma150": false,
-   "ma50": 672.84
+   "ma50": 671.86
   },
   "IWM": {
-   "close": 268.07,
-   "chg1": 0.49,
-   "chg5": 1.19,
+   "close": 267.21,
+   "chg1": -0.32,
+   "chg5": 0.15,
    "above_ma150": false,
-   "ma50": 272.35
+   "ma50": 272.2
   }
  },
  "metrics": {
@@ -1559,10 +1559,10 @@
   "QBTS moved -5.0% on 0.66x volume",
   "DJT moved -9.2% on 2.26x volume"
  ],
- "grouped_date": "2026-12-24",
+ "grouped_date": "2026-12-28",
  "scan_note": "universe 326, candidates 0, ideas 0",
  "held_missing": [],
- "api_calls": 630,
+ "api_calls": 618,
  "held": [
   "PONY",
   "TGTX",
