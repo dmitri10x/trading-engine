@@ -1,6 +1,6 @@
 {
- "mode": "premarket",
- "as_of": "2026-12-29T02:52:30.318406Z",
+ "mode": "close",
+ "as_of": "2026-12-29T19:53:53.613945Z",
  "market": {
   "SPY": {
    "close": 738.58,
@@ -956,7 +956,7 @@
    "atr": 1.28,
    "atr_pct": 9.14,
    "avg_vol": 74397420,
-   "rel_vol": 0.96,
+   "rel_vol": 0.94,
    "hi20": 17.17,
    "hi52": 70.7066,
    "lo20": 11.07,
@@ -1560,9 +1560,8 @@
   "DJT moved -9.2% on 2.26x volume"
  ],
  "grouped_date": "2026-12-28",
- "scan_note": "universe 326, candidates 0, ideas 0",
  "held_missing": [],
- "api_calls": 618,
+ "api_calls": 615,
  "held": [
   "PONY",
   "TGTX",
