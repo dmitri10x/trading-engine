@@ -1,6 +1,6 @@
 {
- "mode": "premarket",
- "as_of": "2026-12-30T01:16:24.379687Z",
+ "mode": "close",
+ "as_of": "2026-12-30T19:26:24.472152Z",
  "market": {
   "SPY": {
    "close": 736.27,
@@ -154,7 +154,7 @@
    "atr": 2.16,
    "atr_pct": 3.26,
    "avg_vol": 2681944,
-   "rel_vol": 0.79,
+   "rel_vol": 0.75,
    "hi20": 69.78,
    "hi52": 135.24,
    "lo20": 62.4,
@@ -1554,9 +1554,8 @@
   "BMNR moved -4.1% on 0.77x volume"
  ],
  "grouped_date": "2026-12-29",
- "scan_note": "universe 326, candidates 0, ideas 0",
  "held_missing": [],
- "api_calls": 625,
+ "api_calls": 620,
  "held": [
   "PONY",
   "TGTX",
