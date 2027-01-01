@@ -1,6 +1,6 @@
 {
  "mode": "close",
- "as_of": "2027-01-01T19:45:41.643160Z",
+ "as_of": "2027-01-01T22:51:54.254185Z",
  "market": {
   "SPY": {
    "close": 723.41,
@@ -7879,5 +7879,5 @@
  ],
  "grouped_date": "2026-12-31",
  "held_missing": [],
- "api_calls": 615
+ "api_calls": 614
 }
