@@ -1,6 +1,6 @@
 {
- "mode": "close",
- "as_of": "2027-01-01T22:51:54.254185Z",
+ "mode": "premarket",
+ "as_of": "2027-01-02T01:09:11.566002Z",
  "market": {
   "SPY": {
    "close": 723.41,
@@ -1544,9 +1544,51 @@
    "note": "Below MA150 (3.84). Rule broken: not a hold under the system.",
    "alerts": [],
    "last_date": "2026-12-31"
+  },
+  "RBRK": {
+   "close": 167.97,
+   "ma150": 101.16,
+   "ma150_full": true,
+   "ma20": 127.55,
+   "ma50": 119.96,
+   "atr": 7.94,
+   "atr_pct": 4.73,
+   "avg_vol": 4301081,
+   "rel_vol": 1.79,
+   "hi20": 170.59,
+   "hi52": 170.59,
+   "lo20": 98.5406,
+   "chg1": 2.03,
+   "chg5": 18.92,
+   "above_ma150": true,
+   "dist_ma150_pct": 66.0,
+   "stop": 156.06,
+   "target": 191.79,
+   "status": "Hold",
+   "note": "66.0% above MA150, trend intact.",
+   "alerts": [],
+   "last_date": "2026-12-31"
   }
  },
- "ideas": [],
+ "ideas": [
+  {
+   "symbol": "RBRK",
+   "name": "Rubrik, Inc.",
+   "setup": "Volume surge",
+   "price": 167.97,
+   "entry": 167.97,
+   "stop": 156.06,
+   "target": 197.75,
+   "r_multiple": 2.5,
+   "mcap_b": 35.1,
+   "atr_pct": 4.73,
+   "rel_vol": 1.79,
+   "chg1": 2.03,
+   "dist_ma150_pct": 66.0,
+   "score": 4,
+   "note": "Volume surge; +2.0% on 1.79x vol; 66.0% above MA150; ATR 4.73%"
+  }
+ ],
  "alerts": [
   "PONY moved +6.0% on 1.33x volume",
   "RGTI moved -5.4% on 0.71x volume",
@@ -1554,8 +1596,9 @@
   "DJT moved +5.8% on 1.65x volume"
  ],
  "grouped_date": "2026-12-31",
+ "scan_note": "universe 326, candidates 2, ideas 1",
  "held_missing": [],
- "api_calls": 614,
+ "api_calls": 634,
  "held": [
   "PONY",
   "TGTX",

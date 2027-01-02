@@ -1,6 +1,6 @@
 {
- "mode": "close",
- "as_of": "2027-01-01T22:51:54.254185Z",
+ "mode": "premarket",
+ "as_of": "2027-01-02T01:09:11.566002Z",
  "market": {
   "SPY": {
    "close": 723.41,
@@ -7858,7 +7858,25 @@
    "last_date": "2026-12-31"
   }
  },
- "ideas": [],
+ "ideas": [
+  {
+   "symbol": "RBRK",
+   "name": "Rubrik, Inc.",
+   "setup": "Volume surge",
+   "price": 167.97,
+   "entry": 167.97,
+   "stop": 156.06,
+   "target": 197.75,
+   "r_multiple": 2.5,
+   "mcap_b": 35.1,
+   "atr_pct": 4.73,
+   "rel_vol": 1.79,
+   "chg1": 2.03,
+   "dist_ma150_pct": 66.0,
+   "score": 4,
+   "note": "Volume surge; +2.0% on 1.79x vol; 66.0% above MA150; ATR 4.73%"
+  }
+ ],
  "alerts": [
   "PONY moved +6.0% on 1.33x volume",
   "RGTI moved -5.4% on 0.71x volume",
@@ -7878,6 +7896,7 @@
   "UAL moved -4.2% on 1.0x volume"
  ],
  "grouped_date": "2026-12-31",
+ "scan_note": "universe 326, candidates 2, ideas 1",
  "held_missing": [],
- "api_calls": 614
+ "api_calls": 634
 }

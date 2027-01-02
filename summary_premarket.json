@@ -1,6 +1,6 @@
 {
  "mode": "premarket",
- "as_of": "2027-01-01T01:20:12.773030Z",
+ "as_of": "2027-01-02T01:09:11.566002Z",
  "market": {
   "SPY": {
    "close": 723.41,
@@ -952,7 +952,7 @@
    "atr": 1.35,
    "atr_pct": 10.68,
    "avg_vol": 71839616,
-   "rel_vol": 0.82,
+   "rel_vol": 0.81,
    "hi20": 17.17,
    "hi52": 70.7066,
    "lo20": 11.07,
@@ -1312,7 +1312,7 @@
    "atr": 6.25,
    "atr_pct": 4.1,
    "avg_vol": 110947592,
-   "rel_vol": 0.51,
+   "rel_vol": 0.5,
    "hi20": 159.9,
    "hi52": 225.64,
    "lo20": 126.88,
@@ -1482,7 +1482,7 @@
    "atr": 0.64,
    "atr_pct": 1.49,
    "avg_vol": 7023058,
-   "rel_vol": 0.64,
+   "rel_vol": 0.62,
    "hi20": 46.47,
    "hi52": 50.65,
    "lo20": 42.347,
@@ -1580,7 +1580,7 @@
    "stop": 156.06,
    "target": 197.75,
    "r_multiple": 2.5,
-   "mcap_b": 34.4,
+   "mcap_b": 35.1,
    "atr_pct": 4.73,
    "rel_vol": 1.79,
    "chg1": 2.03,
@@ -1598,7 +1598,7 @@
  "grouped_date": "2026-12-31",
  "scan_note": "universe 326, candidates 2, ideas 1",
  "held_missing": [],
- "api_calls": 629,
+ "api_calls": 634,
  "held": [
   "PONY",
   "TGTX",
